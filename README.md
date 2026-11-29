@@ -44,6 +44,24 @@
 3. Enable **Developer mode** (top-right toggle).
 4. Click **Load unpacked** and select the cloned `Extension-ProxyFlow` folder.
 
+## Choose the appropriate routing mode
+
+| Mode | Intended behavior |
+| --- | --- |
+| Direct | Normal browser connection without a ProxyFlow-selected proxy |
+| Proxy Active | Route browser traffic through the selected profile |
+| Auto Switch | Apply the configured routing rules for matching destinations |
+
+Routing is browser-scoped. Other applications and operating-system traffic are outside the extension's scope. The extension's connectivity probes contact the documented external diagnostics endpoints; these requests are not telemetry but do disclose network information to those providers.
+
+## Troubleshooting
+
+- Check that the extension is enabled and that browser policies permit proxy changes.
+- Verify the selected profile and test connectivity using the built-in diagnostics.
+- If another proxy extension controls the browser, disable the conflict before testing.
+- Review routing rules if a site behaves unexpectedly. Use the direct mode to isolate proxy-related errors.
+- Never include proxy credentials, private URLs or unredacted network logs in issue reports.
+
 ## Keyboard Shortcuts
 
 | Shortcut | Action |
