@@ -9,9 +9,17 @@
 
 ---
 
+![ProxyFlow Community overview](docs/screenshots/proxyflow-cover-4x3.png)
+
 ## Overview
 
 **ProxyFlow** is a Chromium extension (Google Chrome, Microsoft Edge, Brave) designed strictly for browser-level proxy management without interfering with OS/Windows-wide VPN or system proxy settings. Switch effortlessly between **Direct (Off)**, a selected **Proxy Server**, or **Auto Switch** routing rules per website.
+
+## Interface preview
+
+![ProxyFlow popup with demo profiles](docs/screenshots/proxyflow-ui-demo.png)
+
+The preview is captured from the real extension interface using clearly fictional demo profiles, reserved `.invalid` hostnames and the documentation-only TEST-NET address `203.0.113.42`. It does not expose a working proxy or a real public IP.
 
 ## Key Features
 
