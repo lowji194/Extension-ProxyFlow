@@ -19,6 +19,10 @@
 
 ![ProxyFlow popup with demo profiles](docs/screenshots/proxyflow-ui-demo.png)
 
+![ProxyFlow options with sample HTTP, HTTPS, and SOCKS5 profiles](docs/screenshots/proxyflow-proxies.png)
+
+![Auto Switch rules with sample domains and selected proxy profiles](docs/screenshots/proxyflow-rules.png)
+
 The preview is captured from the real extension interface using clearly fictional demo profiles, reserved `.invalid` hostnames and the documentation-only TEST-NET address `203.0.113.42`. It does not expose a working proxy or a real public IP.
 
 ## Key Features
